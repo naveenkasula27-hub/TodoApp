@@ -1,16 +1,48 @@
-# React + Vite
+Task Manager Pro
+A simple and interactive task management web application built using HTML, CSS, and JavaScript.
+This project helps users add, manage, and track their daily tasks easily in the browser.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Live Demo
+👉 https://naveenkasula27.ccbp.tech/
 
-Currently, two official plugins are available:
+📌 Features
+Add new tasks dynamically
+Mark tasks as completed (checkbox toggle)
+Delete tasks individually
+Save tasks using browser local storage
+Data persists even after page refresh
+Clean and responsive UI
+🛠️ Tech Stack
+HTML5
+CSS3
+JavaScript (Vanilla JS)
+Bootstrap 4 (for layout)
+Local Storage API
+📂 Project Structure
+Task Manager Pro/ │ ├── index.html ├── style.css ├── script.js └── README.md
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+⚙️ How to Run Locally
+Download or clone the repository
+Open the folder in VS Code
+Open index.html in any browser
+Start adding your tasks
+🌐 How to Deploy (GitHub Pages)
+Push code to GitHub repository
+Go to Settings → Pages
+Select:
+Branch: main
+Folder: /root
+Save
+Your live link will be generated automatically
+🧠 What I Learned
+DOM manipulation using JavaScript
+Handling events like click and input
+Working with local storage
+Dynamic creation of HTML elements
+Basic project structuring for web apps
+👨‍💻 Author
+Built by Naveen Kasula
+For practice and learning full-stack basics using frontend technologies.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📌 Note
+This is a frontend-only project. All data is stored in browser local storage.
